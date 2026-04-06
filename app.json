@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "Appointment Booking",
+    "slug": "appointment-booking-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "platforms": [
+      "android"
+    ],
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "android": {
+      "package": "com.mayank.appointmentbooking"
+    }
+  }
+}
