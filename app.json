@@ -12,6 +12,11 @@
     ],
     "android": {
       "package": "com.mayank.appointmentbooking"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "ef7c7ca5-5f8f-495a-b119-51d8b644844a"
+      }
     }
   }
 }
